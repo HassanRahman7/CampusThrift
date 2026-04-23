@@ -27,4 +27,6 @@ CampusThrift is a peer-to-peer platform that enables university students to buy 
 ---
 
 ## 📦 Installation (For Developers)
-
+git clone git@github.com:HassanRahman7/CampusThrift.git
+cd CampusThrift
+# Follow frontend/backend setup guides in respective folders
